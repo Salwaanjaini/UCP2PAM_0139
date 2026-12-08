@@ -1,0 +1,24 @@
+# Android
+.gradle/
+.idea/
+build/
+**/build/
+local.properties
+*.iml
+
+# Backend
+TernakKU/node_modules/
+TernakKU/.env
+TernakKU/coverage/
+TernakKU/*.log
+
+# General
+.DS_Store
+Thumbs.db
+
+.idea/
+.gradle/
+**/build/
+local.properties
+TernakKU/node_modules/
+TernakKU/.env
